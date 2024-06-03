@@ -1,3 +1,7 @@
+# Proof of Concept
+
+Ontwerp en maak een data driven online concept voor een opdrachtgever.
+
 ## Criteria
 
 Deze opdracht is done als:
