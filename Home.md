@@ -2,6 +2,10 @@
 
 Ontwerp en maak een data driven online concept voor een opdrachtgever.
 
+## Deeltaken
+- [Briefing Debriefing](https://github.com/fdnd-task/briefing-debriefing)
+- [Js Fundamentals](https://github.com/Lmikkers/js-fundamentals/wiki)
+
 ## Criteria
 
 Deze opdracht is done als:
