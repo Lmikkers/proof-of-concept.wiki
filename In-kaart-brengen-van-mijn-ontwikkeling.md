@@ -6,10 +6,18 @@
 
 ## DLC's verbeteren
 ### Analyseren
+Voor het verbeteren van het analyseren, wil ik gaan werken met een projectboard, zodat ik met een planning werk. Verder wil ik goed de bestaande informatie inventariseren en dit ook neerzetten in mijn wiki, soms doe ik wel onderzoek, maar documenteer ik dit niet. En als laatste puntje de Readme, dit moet ik standaard gaan invullen, zodat als mensen naar mijn project kijken, weten hoe en wat en een beter beeld er bij krijgen.
+
+- Todo lijst maken/ project board / issues
+- Inventariseren
+- DOD's verwerken
 - Readme invullen
-- Issues inschieten
 
 ### Ontwerpen
+Vorige sprint heb ik het wel gedaan, de states uitwerken, maar dat wil ik wel vaker gaan toepassen. Vaker een breakdown maken, voor mezelf zodat ik een beter beeld krijg met wat ik wil gaan maken en hoe ik dit wil gaan doen.
+
+- UI States
+- Breakdown schetsen
 
 ### Bouwen
 Vaak bij bouwen, zet ik het er op het laatste het erin. Maar dit wil ik nu gaan bijhouden, zodat je in heel het proces mee kan nemen. Ook moet ik gaan uitlichten hoe ik PE heb toegepast en hoe ik let op de performance, hoe ik dat kan verbeteren.
