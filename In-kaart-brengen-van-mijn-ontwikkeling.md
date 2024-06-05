@@ -12,6 +12,11 @@
 ### Bouwen
 
 ### Integreren
+Ik wil vaker committen en pushen met duidelijke beschrijvingen, zodat mijn project overzichtelijk blijft. Dit maakt het voor anderen eenvoudig om te zien wat ik heb gedaan. Bovendien kan ik, als ik een fout heb gemaakt, precies achterhalen waar deze fout zich bevindt en deze corrigeren.
+
+- Vaker comitten en pushen
+- Betere benamingen geven
+
 
 ### Testen
 
