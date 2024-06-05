@@ -11,7 +11,7 @@
 
 ### Bouwen
 
-### Intergreren
+### Integreren
 
 ### Testen
 
