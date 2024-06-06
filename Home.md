@@ -2,9 +2,19 @@
 
 Ontwerp en maak een data driven online concept voor een opdrachtgever.
 
+## Doel van deze opdracht:
+In de sprint Proof of Concept ga je een opdrachtgever helpen met een `data-driven` `online concept`. In deze `mini-meesterproef` laat je zien wat jij kan bereiken in 3 weken. Pas daarbij alle opgedane kennis en vaardigheden toe die je in semester 1 én semester 2 heb opgedaan.
+
+***
+
+
 ## Deeltaken
 > #### [Briefing Debriefing](https://github.com/fdnd-task/briefing-debriefing)
 > #### [Js Fundamentals](https://github.com/Lmikkers/js-fundamentals/wiki)
+
+
+***
+
 
 ## Criteria
 
