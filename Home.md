@@ -12,6 +12,12 @@ In de sprint Proof of Concept ga je een opdrachtgever helpen met een `data-drive
 > #### [Briefing Debriefing](https://github.com/fdnd-task/briefing-debriefing)
 > #### [Js Fundamentals](https://github.com/Lmikkers/js-fundamentals/wiki)
 
+***
+### To do lijst
+Om goed grip te krijgen op wat ik nog moet doen, heb ik een todo lijst gemaakt:
+
+> foto to do lijst
+
 
 ***
 
